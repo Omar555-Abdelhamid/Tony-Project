@@ -1,0 +1,44 @@
+studentID => مينفعش يبقا بحروف
+
+arrow: completeProfile => المفروض ميكونش موجود
+
+success: completeProfile => المسج غلط
+
+resendCode: resetPassword => مفيش جمبها تايمر
+
+newPassword : newPassword: resetPassword => مينفعش يقبل اقل من 8 حروف
+
+
+comments: homepage => مبقدرش اعمل لايك على كومنت
+
+share: homePage =>  في غلط في الكود بيخلي الابلكيشن يعلق و يقفل
+
+profileImage: homePage => عايزيين اول ما ادوس عليها ان هي توديني على صفحة البروفايل
+
+
+validationPost: addPosts => المفروض يعمل فالديشين ان هو لازم يحط فولدر و لازم يحط عنوان للحاجة الي هينزلها
+
+
+regester screen => رفع الصورة ب 20 ميجا
+
+التسجيل بالايميل الجامعي
+
+
+
+
+
+
+
+
+
+
+
+
+==========> صفحات ناقصة
+
+1.	userProfile
+2.	search
+3.	notifications
+4.	report
+5.  friendProfile
+6.	Folders

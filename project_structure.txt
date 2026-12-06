@@ -1,0 +1,127 @@
+Project: eldaheh_app
+Path: E:/Programming Projects/Project Mobile App/Material app/eldaheh_app
+
+-- Top-level files:
+- analysis_options.yaml
+- eldaheh_app.iml
+- pubspec.yaml
+- pubspec.lock
+- README.md
+- testing.txt
+- local.properties
+
+-- android/
+- build.gradle.kts
+- gradle.properties
+- gradlew
+- gradlew.bat
+- local.properties
+- settings.gradle.kts
+- app/
+  - build.gradle.kts
+  - src/
+    - (Android app sources, manifests, java/kotlin files)
+
+-- build/ (build outputs, generated)
+- 2faeb0d168985fe543b2b2618e58625d/
+  - _composite.stamp
+  - gen_dart_plugin_registrant.stamp
+  - gen_localizations.stamp
+- app/, cloud_firestore/, file_picker/, firebase_auth/, firebase_core/, flutter_plugin_android_lifecycle/, image_picker_android/, path_provider_android/, share_plus/, shared_preferences_android/
+  - generated/
+  - intermediates/
+  - outputs/
+  - tmp/
+
+-- ios/
+- Flutter/
+  - AppFrameworkInfo.plist
+  - Debug.xcconfig
+  - flutter_export_environment.sh
+  - Generated.xcconfig
+  - Release.xcconfig
+  - ephemeral/
+- Runner/
+  - AppDelegate.swift
+  - GeneratedPluginRegistrant.h
+  - GeneratedPluginRegistrant.m
+  - Info.plist
+  - Runner-Bridging-Header.h
+  - Assets.xcassets/
+  - Base.lproj/
+  - Runner.xcodeproj/
+  - project.pbxproj
+  - project.xcworkspace/
+  - xcshareddata/
+  - Runner.xcworkspace/
+- RunnerTests/
+  - RunnerTests.swift
+
+-- lib/
+- main.dart
+- core/
+- data/
+- domain/
+- presentation/
+  - pages/
+    - auth/
+      - complete_profile_page.dart   <-- current file
+    - (other pages...)
+  - (widgets, blocs/controllers, etc.)
+
+-- ignore/
+- home_page.dart
+- settings_screen.dart
+- upload_page.dart
+
+-- web/
+- index.html
+- manifest.json
+- favicon.png
+- icons/
+  - Icon-512.png
+  - Icon-maskable-512.png
+  - Icon-maskable-192.png
+  - Icon-192.png
+
+-- linux/
+- CMakeLists.txt
+- flutter/
+- runner/
+
+-- macos/
+- Flutter/
+- Runner/
+- Runner.xcodeproj/
+- Runner.xcworkspace/
+- RunnerTests/
+
+-- windows/
+- CMakeLists.txt
+- flutter/
+- runner/
+- .gitignore (in windows/)
+
+-- test/
+- (unit/widget tests)
+
+-- other notable files & folders
+- gradle/ (wrapper)
+- .idea/ or *.iml files (IDE project files)
+
+
+-- Important / Key files to check first:
+- `pubspec.yaml` (dependencies, assets)
+- `lib/main.dart` (app entrypoint)
+- `lib/presentation/pages/auth/complete_profile_page.dart` (current file)
+- `android/app/build.gradle.kts` (Android module build config)
+- `android/gradle.properties` (build properties)
+- `ios/Runner/Info.plist` (iOS app config)
+- `README.md` (project README)
+
+
+Notes:
+- The `build/` directory and many subfolders contain generated build outputs; I listed them at high level and did not expand all generated files.
+- If you want a fully expanded tree including all `generated`, `intermediates`, and `outputs` files, tell me and I can produce that (it will be large).
+
+Generated on: 2025-11-29
